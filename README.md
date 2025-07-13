@@ -5,12 +5,10 @@ Linux换源脚本
 ## Linux换源解决方法
 - 执行以下命令↓
 
-## 推荐
 ```
 bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/mian1)
 ```
-
-备用
+或者
 ```
 bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/mian)
 ```
