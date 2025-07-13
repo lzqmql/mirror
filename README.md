@@ -7,12 +7,12 @@ Linux换源脚本
 
 ## 推荐
 ```
-bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/mian)
+bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/mian1)
 ```
 
 备用
 ```
-bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/mian1)
+bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/mian)
 ```
 
 
