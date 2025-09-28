@@ -1,7 +1,7 @@
-# Linux换源脚本
+# Linux换源/安装docker脚本
 
 #### 介绍
-Linux换源脚本
+#Linux换源脚本
 ## Linux换源解决方法
 - 执行以下命令↓
 
