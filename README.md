@@ -13,6 +13,15 @@ bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/mian)
 bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/mian1)
 ```
 
+Linux安装docker脚本
+## Linux换源解决方法
+- 执行以下命令↓
+
+```
+bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/docker)
+```
+
+
 
 ## [>>>服务器支持站点<<<](https://fufuidc.com)
 
