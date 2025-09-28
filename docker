@@ -398,8 +398,8 @@ function run_start() {
     if [[ "${PURE_MODE}" == "true" ]]; then
         return
     fi
-    echo -e "+-----------------------------------+"
-    echo -e "欢迎使用 Docker 安装与换源脚本"
+    echo -e "+fufuidc.com+"
+    echo -e "欢迎使用芙芙云（fufuidc.com） Docker 安装与换源脚本"
 }
 
 function run_end() {
