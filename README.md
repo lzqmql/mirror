@@ -1,8 +1,8 @@
 # Linux换源/安装docker脚本
 
-#### 介绍
-#Linux换源脚本
-## Linux换源解决方法
+## 介绍
+##Linux换源脚本
+### Linux换源解决方法
 - 执行以下命令↓
 
 ```
@@ -13,8 +13,8 @@ bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/mian)
 bash <(curl -sSL gitee.com/lzqmql/mirror/raw/master/mian1)
 ```
 
-# Linux安装docker脚本
-## Linux安装docker解决方法
+## Linux安装docker脚本
+### Linux安装docker解决方法
 - 执行以下命令↓
 
 ```
